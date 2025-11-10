@@ -1,0 +1,1 @@
+curl command : "https://managedstorageaccountsss.blob.core.windows.net/testcontainer/steps%20to%20launch%20ec2.txt" -H "x-ms-version: 2017-11-09" -H "Authorization: Bearer $access_token"
